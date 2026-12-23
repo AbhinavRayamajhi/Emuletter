@@ -1,50 +1,5 @@
-# Build output
-/build/
-/bin/
-/out/
-cmake-build-*/
+# Build files
+build/
 
-# CMake
-CMakeCache.txt
-CMakeFiles/
-CMakeScripts/
-cmake_install.cmake
-CTestTestfile.cmake
-Makefile
-*.ninja
-build.ninja
-
-# Compiled objects and executables
-*.o
-*.obj
-*.so
-*.so.*
-*.dylib
-*.dll
-*.exe
-*.a
-*.lib
-*.out
-
-# Debug artifacts
-*.dSYM/
-*.pdb
-*.ilk
-
-# Emulator ROM and save data
-*.gb
-*.gbc
-*.sav
-*.srm
-
-# IDE and editor files
+# IDE files
 .vscode/
-.idea/
-*.code-workspace
-*.sln
-*.suo
-*.vcxproj*
-
-# OS-generated files
-.DS_Store
-Thumbs.db
